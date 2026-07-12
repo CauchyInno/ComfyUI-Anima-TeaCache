@@ -46,7 +46,7 @@ Load Diffusion Model / LoRA
          KSampler
 ```
 
-![Anima TeaCache node](Assets/node.png)
+![Anima TeaCache node](assets/node.png)
 
 You can drag the included workflow directly into ComfyUI:
 
@@ -112,21 +112,39 @@ All comparisons use the same generation settings and seed within each sampler gr
 
 ### `euler a`
 
-| Original | Conservative | Balanced | Aggressive |
-|---|---|---|---|
-| [![Euler A Original](Assets/Euler_A_Original_00002_.png)](Assets/Euler_A_Original_00002_.png) | [![Euler A Conservative](Assets/Euler_A_Conservative_00002_.png)](Assets/Euler_A_Conservative_00002_.png) | [![Euler A Balanced](Assets/Euler_A_Balanced_00002_.png)](Assets/Euler_A_Balanced_00002_.png) | [![Euler A Aggressive](Assets/Euler_A_Aggressive_00002_.png)](Assets/Euler_A_Aggressive_00002_.png) |
+<table>
+  <tr><th>Original</th><th>Conservative</th><th>Balanced</th><th>Aggressive</th></tr>
+  <tr>
+    <td><a href="assets/Euler_A_Original_00002_.png"><img src="assets/Euler_A_Original_00002_.png" alt="Euler A Original" width="220"></a></td>
+    <td><a href="assets/Euler_A_Conservative_00002_.png"><img src="assets/Euler_A_Conservative_00002_.png" alt="Euler A Conservative" width="220"></a></td>
+    <td><a href="assets/Euler_A_Balanced_00002_.png"><img src="assets/Euler_A_Balanced_00002_.png" alt="Euler A Balanced" width="220"></a></td>
+    <td><a href="assets/Euler_A_Aggressive_00002_.png"><img src="assets/Euler_A_Aggressive_00002_.png" alt="Euler A Aggressive" width="220"></a></td>
+  </tr>
+</table>
 
 ### `er sde`
 
-| Original | Conservative | Balanced | Aggressive |
-|---|---|---|---|
-| [![ER SDE Original](Assets/Er_Sde_Original_00001_.png)](Assets/Er_Sde_Original_00001_.png) | [![ER SDE Conservative](Assets/Er_Sde_Conservative_00001_.png)](Assets/Er_Sde_Conservative_00001_.png) | [![ER SDE Balanced](Assets/Er_Sde_Balanced_00001_.png)](Assets/Er_Sde_Balanced_00001_.png) | [![ER SDE Aggressive](Assets/Er_Sde_Aggressive_00001_.png)](Assets/Er_Sde_Aggressive_00001_.png) |
+<table>
+  <tr><th>Original</th><th>Conservative</th><th>Balanced</th><th>Aggressive</th></tr>
+  <tr>
+    <td><a href="assets/Er_Sde_Original_00001_.png"><img src="assets/Er_Sde_Original_00001_.png" alt="ER SDE Original" width="220"></a></td>
+    <td><a href="assets/Er_Sde_Conservative_00001_.png"><img src="assets/Er_Sde_Conservative_00001_.png" alt="ER SDE Conservative" width="220"></a></td>
+    <td><a href="assets/Er_Sde_Balanced_00001_.png"><img src="assets/Er_Sde_Balanced_00001_.png" alt="ER SDE Balanced" width="220"></a></td>
+    <td><a href="assets/Er_Sde_Aggressive_00001_.png"><img src="assets/Er_Sde_Aggressive_00001_.png" alt="ER SDE Aggressive" width="220"></a></td>
+  </tr>
+</table>
 
 ### `euler`
 
-| Original | Conservative | Balanced | Aggressive |
-|---|---|---|---|
-| [![Euler Original](Assets/Euler_Original_00002_.png)](Assets/Euler_Original_00002_.png) | [![Euler Conservative](Assets/Euler_Conservative_00002_.png)](Assets/Euler_Conservative_00002_.png) | [![Euler Balanced](Assets/Euler_Balanced_00002_.png)](Assets/Euler_Balanced_00002_.png) | [![Euler Aggressive](Assets/Euler_Aggressive_00002_.png)](Assets/Euler_Aggressive_00002_.png) |
+<table>
+  <tr><th>Original</th><th>Conservative</th><th>Balanced</th><th>Aggressive</th></tr>
+  <tr>
+    <td><a href="assets/Euler_Original_00002_.png"><img src="assets/Euler_Original_00002_.png" alt="Euler Original" width="220"></a></td>
+    <td><a href="assets/Euler_Conservative_00002_.png"><img src="assets/Euler_Conservative_00002_.png" alt="Euler Conservative" width="220"></a></td>
+    <td><a href="assets/Euler_Balanced_00002_.png"><img src="assets/Euler_Balanced_00002_.png" alt="Euler Balanced" width="220"></a></td>
+    <td><a href="assets/Euler_Aggressive_00002_.png"><img src="assets/Euler_Aggressive_00002_.png" alt="Euler Aggressive" width="220"></a></td>
+  </tr>
+</table>
 
 ## Acknowledgements
 

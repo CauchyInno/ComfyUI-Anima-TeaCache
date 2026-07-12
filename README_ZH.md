@@ -46,7 +46,7 @@ Load Diffusion Model / LoRA
          KSampler
 ```
 
-![Anima TeaCache 节点](Assets/node.png)
+![Anima TeaCache 节点](assets/node.png)
 
 可直接将示例工作流拖入 ComfyUI：
 
@@ -112,21 +112,39 @@ Load Diffusion Model / LoRA
 
 ### `euler a`
 
-| 原始 | 保守 | 平衡 | 激进 |
-|---|---|---|---|
-| [![Euler A 原始](Assets/Euler_A_Original_00002_.png)](Assets/Euler_A_Original_00002_.png) | [![Euler A 保守](Assets/Euler_A_Conservative_00002_.png)](Assets/Euler_A_Conservative_00002_.png) | [![Euler A 平衡](Assets/Euler_A_Balanced_00002_.png)](Assets/Euler_A_Balanced_00002_.png) | [![Euler A 激进](Assets/Euler_A_Aggressive_00002_.png)](Assets/Euler_A_Aggressive_00002_.png) |
+<table>
+  <tr><th>原始</th><th>保守</th><th>平衡</th><th>激进</th></tr>
+  <tr>
+    <td><a href="assets/Euler_A_Original_00002_.png"><img src="assets/Euler_A_Original_00002_.png" alt="Euler A 原始" width="220"></a></td>
+    <td><a href="assets/Euler_A_Conservative_00002_.png"><img src="assets/Euler_A_Conservative_00002_.png" alt="Euler A 保守" width="220"></a></td>
+    <td><a href="assets/Euler_A_Balanced_00002_.png"><img src="assets/Euler_A_Balanced_00002_.png" alt="Euler A 平衡" width="220"></a></td>
+    <td><a href="assets/Euler_A_Aggressive_00002_.png"><img src="assets/Euler_A_Aggressive_00002_.png" alt="Euler A 激进" width="220"></a></td>
+  </tr>
+</table>
 
 ### `er sde`
 
-| 原始 | 保守 | 平衡 | 激进 |
-|---|---|---|---|
-| [![ER SDE 原始](Assets/Er_Sde_Original_00001_.png)](Assets/Er_Sde_Original_00001_.png) | [![ER SDE 保守](Assets/Er_Sde_Conservative_00001_.png)](Assets/Er_Sde_Conservative_00001_.png) | [![ER SDE 平衡](Assets/Er_Sde_Balanced_00001_.png)](Assets/Er_Sde_Balanced_00001_.png) | [![ER SDE 激进](Assets/Er_Sde_Aggressive_00001_.png)](Assets/Er_Sde_Aggressive_00001_.png) |
+<table>
+  <tr><th>原始</th><th>保守</th><th>平衡</th><th>激进</th></tr>
+  <tr>
+    <td><a href="assets/Er_Sde_Original_00001_.png"><img src="assets/Er_Sde_Original_00001_.png" alt="ER SDE 原始" width="220"></a></td>
+    <td><a href="assets/Er_Sde_Conservative_00001_.png"><img src="assets/Er_Sde_Conservative_00001_.png" alt="ER SDE 保守" width="220"></a></td>
+    <td><a href="assets/Er_Sde_Balanced_00001_.png"><img src="assets/Er_Sde_Balanced_00001_.png" alt="ER SDE 平衡" width="220"></a></td>
+    <td><a href="assets/Er_Sde_Aggressive_00001_.png"><img src="assets/Er_Sde_Aggressive_00001_.png" alt="ER SDE 激进" width="220"></a></td>
+  </tr>
+</table>
 
 ### `euler`
 
-| 原始 | 保守 | 平衡 | 激进 |
-|---|---|---|---|
-| [![Euler 原始](Assets/Euler_Original_00002_.png)](Assets/Euler_Original_00002_.png) | [![Euler 保守](Assets/Euler_Conservative_00002_.png)](Assets/Euler_Conservative_00002_.png) | [![Euler 平衡](Assets/Euler_Balanced_00002_.png)](Assets/Euler_Balanced_00002_.png) | [![Euler 激进](Assets/Euler_Aggressive_00002_.png)](Assets/Euler_Aggressive_00002_.png) |
+<table>
+  <tr><th>原始</th><th>保守</th><th>平衡</th><th>激进</th></tr>
+  <tr>
+    <td><a href="assets/Euler_Original_00002_.png"><img src="assets/Euler_Original_00002_.png" alt="Euler 原始" width="220"></a></td>
+    <td><a href="assets/Euler_Conservative_00002_.png"><img src="assets/Euler_Conservative_00002_.png" alt="Euler 保守" width="220"></a></td>
+    <td><a href="assets/Euler_Balanced_00002_.png"><img src="assets/Euler_Balanced_00002_.png" alt="Euler 平衡" width="220"></a></td>
+    <td><a href="assets/Euler_Aggressive_00002_.png"><img src="assets/Euler_Aggressive_00002_.png" alt="Euler 激进" width="220"></a></td>
+  </tr>
+</table>
 
 ## 致谢
 
