@@ -1,5 +1,7 @@
 # ComfyUI-Anima-TeaCache
 
+> **Tip:** This node is still experimental. The current coefficients were fitted using pure-tag prompts, and performance may be poor with natural-language prompts. Please evaluate the results carefully and use this node at your own discretion. Be sure to read this entire README before use. **LLLite is not supported at this time.**
+
 [简体中文](README_ZH.md) | **English**
 
 TeaCache acceleration for the native ComfyUI implementation of [circlestone-labs/Anima](https://huggingface.co/circlestone-labs/Anima).

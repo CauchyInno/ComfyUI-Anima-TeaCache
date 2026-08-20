@@ -1,5 +1,7 @@
 # ComfyUI-Anima-TeaCache
 
+> **提示：** 本节点仍处于实验阶段。目前使用纯 Tag 提示词拟合的系数，在自然语言提示词下的表现可能不佳，请根据实际效果谨慎斟酌使用。使用前务必完整阅读本 README。**目前暂不支持 LLLite。**
+
 **简体中文** | [English](README.md)
 
 适用于 ComfyUI 原生 [circlestone-labs/Anima](https://huggingface.co/circlestone-labs/Anima) 模型的 TeaCache 加速插件。
