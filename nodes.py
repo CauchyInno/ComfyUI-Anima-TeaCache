@@ -252,11 +252,28 @@ class AnimaTeaCacheRuntime:
         if extra_pos_emb is not None:
             assert hidden_states.shape == extra_pos_emb.shape
 
+        # Keep ComfyUI model patches active when TeaCache takes over the
+        # diffusion-model forward.  In particular, Anima LLLite prepares its
+        # conditioning in a post-input patch and applies the conditioning to
+        # attention/MLP inputs through the transformer patch collections.
+        transformer_options = kwargs.get("transformer_options", {})
+        patches = transformer_options.get("patches", {})
+        if "post_input" in patches:
+            transformer_options = transformer_options.copy()
+            transformer_options["model_patch_data"] = {}
+            for patch in patches["post_input"]:
+                out = patch({
+                    "img": hidden_states,
+                    "x": x,
+                    "transformer_options": transformer_options,
+                })
+                hidden_states = out["img"]
+
         block_kwargs = {
             "rope_emb_L_1_1_D": rope_embedding.unsqueeze(1).unsqueeze(0),
             "adaln_lora_B_T_3D": adaln_lora,
             "extra_per_block_pos_emb": extra_pos_emb,
-            "transformer_options": kwargs.get("transformer_options", {}),
+            "transformer_options": transformer_options,
         }
         if hidden_states.dtype == torch.float16:
             hidden_states = hidden_states.float()
@@ -273,7 +290,8 @@ class AnimaTeaCacheRuntime:
 
         if decision.should_calc:
             original_hidden_states = hidden_states
-            for block in diffusion_model.blocks:
+            for block_index, block in enumerate(diffusion_model.blocks):
+                transformer_options["block_index"] = block_index
                 hidden_states = block(
                     hidden_states,
                     timestep_embedding,

@@ -1,6 +1,6 @@
 # ComfyUI-Anima-TeaCache
 
-> **Tip:** This node is still experimental. The current coefficients were fitted using pure-tag prompts, and performance may be poor with natural-language prompts. Please evaluate the results carefully and use this node at your own discretion. Be sure to read this entire README before use. **LLLite is not supported at this time.**
+> **Tip:** This node is still experimental. The current coefficients were fitted using pure-tag prompts, and performance may be poor with natural-language prompts. Please evaluate the results carefully and use this node at your own discretion. Be sure to read this entire README before use. **LLLite patch hooks are supported on a best-effort basis, but the current coefficients were not fitted specifically for LLLite, so TeaCache effectiveness and image quality with LLLite are not guaranteed.**
 
 [简体中文](README_ZH.md) | **English**
 
